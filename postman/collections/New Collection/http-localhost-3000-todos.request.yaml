@@ -1,0 +1,13 @@
+$kind: http-request
+name: http://localhost:3000/todos
+description: ""
+url: http://localhost:3000/todos
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \  \"dueDate\": \"2026-12-15\"\r
+
+    }"
+order: 1000

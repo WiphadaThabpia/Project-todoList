@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:3000/todos
+description: ""
+url: http://localhost:3000/todos
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"ทำงานบ้าน\",\r
+
+    \  \"description\": \"ซักผ้า\",\r
+
+    \  \"dueDate\": \"2026-12-21\"\r
+
+    }"
+order: 2000
